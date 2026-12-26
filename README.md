@@ -1,6 +1,6 @@
 # Our Journey to Jannah ♡
 
-A shared daily progress tracker for eight friends, with an individual checklist for each member and a group dashboard.
+A shared daily progress tracker for sixteen friends, with an individual checklist for each member and a group dashboard.
 
 ## Daily checklist
 
