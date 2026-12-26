@@ -11,16 +11,6 @@ Every member's space is organized into two titled sections, in this order:
 
 The tracker includes daily progress, a shared group dashboard, date selection and per-member history. Older nine-item Adhkar check-ins are preserved when loaded: the five new Salat checkboxes start unchecked.
 
-## Run locally
-
-Requirements: Node.js 18 or newer.
-
-```bash
-npm start
-```
-
-Open http://localhost:3000 in your browser.
-
 ## Important
 
 The project stores shared progress in `data/progress.json` on the server. For multiple people to see the same progress, host the Node.js app on a server accessible to all group members. Do not use a temporary local server as the shared online link.
